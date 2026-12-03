@@ -1,0 +1,377 @@
+[
+  {
+    "source": "experiment_directional_a_v1/check.py",
+    "sha256_original": "d2fddb027bfce49c37a1507cd28b74235aadc319068ff5af78a2a667111ed37a",
+    "packaged": "historical_source/experiment_directional_a_v1/check.py"
+  },
+  {
+    "source": "experiment_directional_a_v1/common_a.py",
+    "sha256_original": "62d2af4fb688838cdbd8f51831d893799cfca1db1d9c3df0d1f7e05760074c5a",
+    "packaged": "historical_source/experiment_directional_a_v1/common_a.py"
+  },
+  {
+    "source": "experiment_directional_a_v1/evaluate.py",
+    "sha256_original": "81a4c7a12e9385c58914caf57103287812453a165521faa2907a95cf8bb65dc3",
+    "packaged": "historical_source/experiment_directional_a_v1/evaluate.py"
+  },
+  {
+    "source": "experiment_directional_a_v1/prepare.py",
+    "sha256_original": "87bba38b8f90ce83be1499cba660af6bc543ccad74b14c8fe9ead430e513bd59",
+    "packaged": "historical_source/experiment_directional_a_v1/prepare.py"
+  },
+  {
+    "source": "experiment_directional_a_v1/train.py",
+    "sha256_original": "e18b3199d99f28dda295e3225a4db3265e4194a06e1dd88464fc261c35872cb7",
+    "packaged": "historical_source/experiment_directional_a_v1/train.py"
+  },
+  {
+    "source": "experiment_directional_a_v1/verify.py",
+    "sha256_original": "734689a242afeee95dda19ba0f9f543e19312a6112092a2edb53327dea4553c7",
+    "packaged": "historical_source/experiment_directional_a_v1/verify.py"
+  },
+  {
+    "source": "experiment_erm_pls_factor_v1/evaluate.py",
+    "sha256_original": "41a863a09e1814d0c63ed745850e4af4e42d13a2dc1ac9b8a8369d3b70e2380b",
+    "packaged": "historical_source/experiment_erm_pls_factor_v1/evaluate.py"
+  },
+  {
+    "source": "experiment_erm_pls_factor_v1/train.py",
+    "sha256_original": "ef9b8d0c45bd8ce90c3e5d55f5d245ef8b20ba32200ae239e1d424f4a02c4307",
+    "packaged": "historical_source/experiment_erm_pls_factor_v1/train.py"
+  },
+  {
+    "source": "experiment_erm_pls_factor_v1/verify.py",
+    "sha256_original": "c9a2d630984ecb59360a2c471a5e3873079941677c14b0bd578267499858cf37",
+    "packaged": "historical_source/experiment_erm_pls_factor_v1/verify.py"
+  },
+  {
+    "source": "experiment_pca_control_v1/common_pca.py",
+    "sha256_original": "68be6039301af2a9a7d50a8db8e6e400899a8e539e853c73007e2b1f9c42a9df",
+    "packaged": "historical_source/experiment_pca_control_v1/common_pca.py"
+  },
+  {
+    "source": "experiment_pca_control_v1/init.py",
+    "sha256_original": "bb83b4f47d72094c744c81dd1e6ba70481e9499c9503ed66120c91aaf8c17d9a",
+    "packaged": "historical_source/experiment_pca_control_v1/init.py"
+  },
+  {
+    "source": "experiment_pca_control_v1/select_evaluate.py",
+    "sha256_original": "b7e91b9c403b9c6f0f97dd046ac73a5c059e0fadc4500b9d6abfb0fdf18f0137",
+    "packaged": "historical_source/experiment_pca_control_v1/select_evaluate.py"
+  },
+  {
+    "source": "experiment_pca_control_v1/train.py",
+    "sha256_original": "9bd1f2dc0856c111de64c1d9cf604538bf00f1a7bd97add49eb0fc2e05835b8d",
+    "packaged": "historical_source/experiment_pca_control_v1/train.py"
+  },
+  {
+    "source": "experiment_pca_control_v1/verify.py",
+    "sha256_original": "1894a974e2409ad1c7a2a6788d538513ca9456a8c185dfd7c3d871c1618ff128",
+    "packaged": "historical_source/experiment_pca_control_v1/verify.py"
+  },
+  {
+    "source": "experiment_directional_strength_v1/analyze.py",
+    "sha256_original": "8068f1eaef5fb19c37f84963379dbe41598cdd8828cc466a66f327314ee59a5b",
+    "packaged": "historical_source/experiment_directional_strength_v1/analyze.py"
+  },
+  {
+    "source": "experiment_directional_strength_v1/common_strength.py",
+    "sha256_original": "53933dc4daea72b1c0a94059f27042648f5305a4d255cc8c2e1f4bf9a81e1cda",
+    "packaged": "historical_source/experiment_directional_strength_v1/common_strength.py"
+  },
+  {
+    "source": "experiment_directional_strength_v1/evaluate.py",
+    "sha256_original": "9076aa66acdba0f8a66cb295e0c162ac7f7ad9282e265ae7282d0b95a1d540b5",
+    "packaged": "historical_source/experiment_directional_strength_v1/evaluate.py"
+  },
+  {
+    "source": "experiment_directional_strength_v1/init.py",
+    "sha256_original": "253d5db3e519df8dc36614edd28f401750cda8ded2e85f33e85281e6478d891a",
+    "packaged": "historical_source/experiment_directional_strength_v1/init.py"
+  },
+  {
+    "source": "experiment_directional_strength_v1/train.py",
+    "sha256_original": "e41237516232baabb37d9cd6e51046febd20464ac8fdaaf3257c198b1a6c78ee",
+    "packaged": "historical_source/experiment_directional_strength_v1/train.py"
+  },
+  {
+    "source": "experiment_directional_strength_v1/verify.py",
+    "sha256_original": "127e1b639c53efd090fd2da85d982072f063263e11e59536f0718d5c2227722e",
+    "packaged": "historical_source/experiment_directional_strength_v1/verify.py"
+  },
+  {
+    "source": "experiment_directional_selection_v1/evaluate.py",
+    "sha256_original": "0a24730c9e4ab80ca6dacdb7fa6cc29c6349fca93b68461bea6d8ec6c95f371a",
+    "packaged": "historical_source/experiment_directional_selection_v1/evaluate.py"
+  },
+  {
+    "source": "experiment_directional_selection_v1/source_select.py",
+    "sha256_original": "4df5f14bd9f761c5ec4c57e9c0114d23908f7d1ca86c6643177bc85af80c90f9",
+    "packaged": "historical_source/experiment_directional_selection_v1/source_select.py"
+  },
+  {
+    "source": "experiment_directional_selection_v1/verify.py",
+    "sha256_original": "1e5c1952c36ad9d833ea849cdd5bdce64b7c56b07430811be8497e7e1a14ae32",
+    "packaged": "historical_source/experiment_directional_selection_v1/verify.py"
+  },
+  {
+    "source": "tcn_pls_attribution_20260919/evaluate_supplement.py",
+    "sha256_original": "8175bee787977d7e7d72ccf7f7b7e1da125cb9e911d8a7495e0fb13ba83f79c4",
+    "packaged": "historical_source/tcn_pls_attribution_20260919/evaluate_supplement.py"
+  },
+  {
+    "source": "tcn_pls_attribution_20260919/source_audit.py",
+    "sha256_original": "06742970b9aac4a1a83781ca095307fc16aaf0afa8dd4a61b95cab27b23dd9d5",
+    "packaged": "historical_source/tcn_pls_attribution_20260919/source_audit.py"
+  },
+  {
+    "source": "tcn_pls_attribution_20260919/verify_supplement.py",
+    "sha256_original": "538e032a09b3c6aa30371165b2592d99db070b450941f91b92a837298ea349c8",
+    "packaged": "historical_source/tcn_pls_attribution_20260919/verify_supplement.py"
+  },
+  {
+    "source": "direction_pairing_validation_20260922/evaluate.py",
+    "sha256_original": "eed09a83af7b40e0cb183fc9b182133242f2ffc4c0efeaeca9b0310230fdbbb3",
+    "packaged": "historical_source/direction_pairing_validation_20260922/evaluate.py"
+  },
+  {
+    "source": "direction_pairing_validation_20260922/source_select.py",
+    "sha256_original": "76ce215fa5aef4ffd53a2ccb7fb3b65730ac1f288ecfe65f703b5ff53117b70b",
+    "packaged": "historical_source/direction_pairing_validation_20260922/source_select.py"
+  },
+  {
+    "source": "direction_pairing_validation_20260922/train.py",
+    "sha256_original": "4487b9ce5b77f4ad234e01d064ae715bb34a16050d14236ac24b4faed415d61e",
+    "packaged": "historical_source/direction_pairing_validation_20260922/train.py"
+  },
+  {
+    "source": "direction_pairing_validation_20260922/verify.py",
+    "sha256_original": "7b48a989d625e62f1ad6a467579148d6da49282ed8c1e78126e38ba7eb1fc61a",
+    "packaged": "historical_source/direction_pairing_validation_20260922/verify.py"
+  },
+  {
+    "source": "source_composition_20260919/check_preparation.py",
+    "sha256_original": "08fd0dd919b63dc67465302a20e65af5543c3d3affce503fb9ed3ade21f448c4",
+    "packaged": "historical_source/source_composition_20260919/check_preparation.py"
+  },
+  {
+    "source": "source_composition_20260919/common.py",
+    "sha256_original": "ed3f4807521b3ad0f13e399da6bdf483dfcca7771a5fc44af066663d0cf4f20d",
+    "packaged": "historical_source/source_composition_20260919/common.py"
+  },
+  {
+    "source": "source_composition_20260919/evaluate.py",
+    "sha256_original": "904e2597d10bd65a627a6d6b0283dbe2e6f77276fed874b8a89f64fa199b9f69",
+    "packaged": "historical_source/source_composition_20260919/evaluate.py"
+  },
+  {
+    "source": "source_composition_20260919/extract_sources.py",
+    "sha256_original": "e90227cb876dc1bd91ff6a1252e2a3e4a37c07604b90982f76425826f36e6471",
+    "packaged": "historical_source/source_composition_20260919/extract_sources.py"
+  },
+  {
+    "source": "source_composition_20260919/prepare.py",
+    "sha256_original": "2c9b2837f0ebc5a0d0a79ba0d1a2c9fe187ab7085f01850be2771f8041a188e9",
+    "packaged": "historical_source/source_composition_20260919/prepare.py"
+  },
+  {
+    "source": "source_composition_20260919/report.py",
+    "sha256_original": "999c74e4883d54f36a8019e8685039550a097200ffd5fd614f59013952f48676",
+    "packaged": "historical_source/source_composition_20260919/report.py"
+  },
+  {
+    "source": "source_composition_20260919/source_gate.py",
+    "sha256_original": "d16f0bf171ce54f433a9ae99947436a46b7e2b27e003d1d86a5595b105c70250",
+    "packaged": "historical_source/source_composition_20260919/source_gate.py"
+  },
+  {
+    "source": "source_composition_20260919/train.py",
+    "sha256_original": "526093573c60a4ef6a6219d308cbf9fccef129ac802072a4afec733e0e601bbd",
+    "packaged": "historical_source/source_composition_20260919/train.py"
+  },
+  {
+    "source": "source_composition_20260919/verify.py",
+    "sha256_original": "0042411ef14889d12d5bcde8818b352a4f1020fc6387121bc0579d70c7a6681d",
+    "packaged": "historical_source/source_composition_20260919/verify.py"
+  },
+  {
+    "source": "experiment_robust_tcn_v1/check_objectives.py",
+    "sha256_original": "b7c12f219dcfd39aeab04ae80c6d1ae5e6bf53fc494a647150c6a78ffdd1a0e7",
+    "packaged": "historical_source/experiment_robust_tcn_v1/check_objectives.py"
+  },
+  {
+    "source": "experiment_robust_tcn_v1/evaluate.py",
+    "sha256_original": "0a18482a73b00d18ed04b7d711e2f62777c74f6c66e3b93ea7c9d94eeb428f19",
+    "packaged": "historical_source/experiment_robust_tcn_v1/evaluate.py"
+  },
+  {
+    "source": "experiment_robust_tcn_v1/objectives.py",
+    "sha256_original": "6510626f0756df78832cda02b4c2d99c4b33080a74e8abce5d9af9803607fb02",
+    "packaged": "historical_source/experiment_robust_tcn_v1/objectives.py"
+  },
+  {
+    "source": "experiment_robust_tcn_v1/train.py",
+    "sha256_original": "80dab07756b67c2b536535c716d651a6d0ffba4ac4320a35aea2571f0274bd2d",
+    "packaged": "historical_source/experiment_robust_tcn_v1/train.py"
+  },
+  {
+    "source": "experiment_robust_tcn_v1/verify.py",
+    "sha256_original": "2e08be616290aca7bb8aacb643ccf2ba1afacdf302564df35ecba119acadde93",
+    "packaged": "historical_source/experiment_robust_tcn_v1/verify.py"
+  },
+  {
+    "source": "review_validation_20260928/seed_extension/complete_old_later.py",
+    "sha256_original": "7057ab5ab3c7383162319bec6b4d5bd537348ec5cabe97a281200374c9348190",
+    "packaged": "historical_source/review_validation_20260928/seed_extension/complete_old_later.py"
+  },
+  {
+    "source": "review_validation_20260928/seed_extension/evaluate_extension.py",
+    "sha256_original": "116adde81448f6c8307e9106c9d4360cfb7a359c0a1418768762001802c7b635",
+    "packaged": "historical_source/review_validation_20260928/seed_extension/evaluate_extension.py"
+  },
+  {
+    "source": "review_validation_20260928/seed_extension/select_extension.py",
+    "sha256_original": "a09e649b9e9dc16545ee9230f83d5a2bb02efff3875fe4e5bfedb587c1a8bb5b",
+    "packaged": "historical_source/review_validation_20260928/seed_extension/select_extension.py"
+  },
+  {
+    "source": "review_validation_20260928/seed_extension/summarize.py",
+    "sha256_original": "c339b3d61898ca2f80e2e3f4a944fca6b3299a008ed8cd56db430b1cc6857860",
+    "packaged": "historical_source/review_validation_20260928/seed_extension/summarize.py"
+  },
+  {
+    "source": "review_validation_20260928/seed_extension/train_extension.py",
+    "sha256_original": "c0f83e0ea2c2dba96166c28e9eae9a422eeac06d83b090f1de0f17ba7ad3bbba",
+    "packaged": "historical_source/review_validation_20260928/seed_extension/train_extension.py"
+  },
+  {
+    "source": "review_validation_20260928/seed_extension/verify_extension.py",
+    "sha256_original": "ccd299f1a9ea8b035ba6f69979105d5cf9a613b5fea239b47c6474dfeb0fd221",
+    "packaged": "historical_source/review_validation_20260928/seed_extension/verify_extension.py"
+  },
+  {
+    "source": "review_validation_20260928/seed_extension_43_44/evaluate_extension.py",
+    "sha256_original": "0a81a5e4e1280ca90bebb1b82d252b6f53c869f5646b06d883aa3f1b1b0fbe25",
+    "packaged": "historical_source/review_validation_20260928/seed_extension_43_44/evaluate_extension.py"
+  },
+  {
+    "source": "review_validation_20260928/seed_extension_43_44/select_extension.py",
+    "sha256_original": "c869875cb9a39c656259e7d1283dd9c3cc4a8b20459212d3d50b5e21ee4914b2",
+    "packaged": "historical_source/review_validation_20260928/seed_extension_43_44/select_extension.py"
+  },
+  {
+    "source": "review_validation_20260928/seed_extension_43_44/summarize.py",
+    "sha256_original": "05fdb5796c5a660a43138cb337902a155fe874f91280530dc3ec65b15a393af3",
+    "packaged": "historical_source/review_validation_20260928/seed_extension_43_44/summarize.py"
+  },
+  {
+    "source": "review_validation_20260928/seed_extension_43_44/train_extension.py",
+    "sha256_original": "b840bb0377ae9d250378740dd9ab8da316767bf69f36cbd3f20310cf3ee31422",
+    "packaged": "historical_source/review_validation_20260928/seed_extension_43_44/train_extension.py"
+  },
+  {
+    "source": "review_validation_20260928/seed_extension_43_44/train_extension_recovery.py",
+    "sha256_original": "dbe376e6a39a55f8569794945dcbc7b303c02348bbe3e44fe3704f54d654b284",
+    "packaged": "historical_source/review_validation_20260928/seed_extension_43_44/train_extension_recovery.py"
+  },
+  {
+    "source": "review_validation_20260928/seed_extension_43_44/verify_extension.py",
+    "sha256_original": "f64801c1aa7165b292a808cd54c7f4c2f3c3c2e9c8cfc7b15284c51247720c50",
+    "packaged": "historical_source/review_validation_20260928/seed_extension_43_44/verify_extension.py"
+  },
+  {
+    "source": "review_validation_20260928/selection_all7/evaluate_saved.py",
+    "sha256_original": "00502ddda1d98694e4dc188bc1d4e7dc1350ec0da155d975b4d2f745ab27b21e",
+    "packaged": "historical_source/review_validation_20260928/selection_all7/evaluate_saved.py"
+  },
+  {
+    "source": "review_validation_20260928/external_comparison_v1/evaluate.py",
+    "sha256_original": "5606abac3963f2c5cc5766c938923a7dec72aee0078253bca97884899d2c905a",
+    "packaged": "historical_source/review_validation_20260928/external_comparison_v1/evaluate.py"
+  },
+  {
+    "source": "review_validation_20260928/external_comparison_v1/run_experiment.py",
+    "sha256_original": "f8cbee911f6f06596a5af6e31541542c419e615ceff8a35ca65995da1f133cd0",
+    "packaged": "historical_source/review_validation_20260928/external_comparison_v1/run_experiment.py"
+  },
+  {
+    "source": "review_validation_20260928/external_comparison_v1/summarize.py",
+    "sha256_original": "f1d1d11c5f9953f70373e73e31f9fa29cbe6634306de956e7ca6f1adbbdc0b13",
+    "packaged": "historical_source/review_validation_20260928/external_comparison_v1/summarize.py"
+  },
+  {
+    "source": "review_validation_20260928/external_comparison_v1/verify.py",
+    "sha256_original": "4fbb76ccfddcb156d3c615106de4a5a5f23202830e462b6280639fe76b0a01b1",
+    "packaged": "historical_source/review_validation_20260928/external_comparison_v1/verify.py"
+  },
+  {
+    "source": "review_validation_20260928/source_composition_all7/draw_figure9.py",
+    "sha256_original": "57e0cac0c33c727f2b14b7feffcd3b620aaf10a5da491a90dc8006786d9fecd7",
+    "packaged": "historical_source/review_validation_20260928/source_composition_all7/draw_figure9.py"
+  },
+  {
+    "source": "review_validation_20260928/source_composition_all7/evaluate.py",
+    "sha256_original": "ea280e358fe358e21d26f90f04d23efafee3ff58d4940886c2520448d8c8c682",
+    "packaged": "historical_source/review_validation_20260928/source_composition_all7/evaluate.py"
+  },
+  {
+    "source": "review_validation_20260928/source_composition_all7/run_extension.py",
+    "sha256_original": "3cd7daa5202ccaee1743898867b366ca35d329af9031539ce7b62ccbb38703ff",
+    "packaged": "historical_source/review_validation_20260928/source_composition_all7/run_extension.py"
+  },
+  {
+    "source": "review_validation_20260928/source_composition_all7/summarize.py",
+    "sha256_original": "ddb2994e42d4c84c46f46f79631e2ce0f0f98aec88ce8469f22d287da128f733",
+    "packaged": "historical_source/review_validation_20260928/source_composition_all7/summarize.py"
+  },
+  {
+    "source": "review_validation_20260928/source_composition_all7/verify.py",
+    "sha256_original": "2194e05c21d72ad2d648115e9d30c623b476179e37da182b7d10512b654c14bb",
+    "packaged": "historical_source/review_validation_20260928/source_composition_all7/verify.py"
+  },
+  {
+    "source": "review_validation_20260928/4.2_图3重绘/draw_figure3.py",
+    "sha256_original": "a2e5132d2b660277a06b99cae33e55510a413f8c81a826e140c086c65cede805",
+    "packaged": "historical_source/review_validation_20260928/4.2_图3重绘/draw_figure3.py"
+  },
+  {
+    "source": "review_validation_20260928/4.3_图4重绘/draw_figure4.py",
+    "sha256_original": "951fc6105ce5a0b5282082e84c757191102906b83094d1fa52d9cacd47d56efe",
+    "packaged": "historical_source/review_validation_20260928/4.3_图4重绘/draw_figure4.py"
+  },
+  {
+    "source": "review_validation_20260928/4.4_图6图7重绘/draw_fig6_scatter.py",
+    "sha256_original": "b548c92fc27d2d4a03810e5627f0edac959bcdec848a6b1eb693d345ab9d4b80",
+    "packaged": "historical_source/review_validation_20260928/4.4_图6图7重绘/draw_fig6_scatter.py"
+  },
+  {
+    "source": "review_validation_20260928/4.4_图6图7重绘/draw_figures.py",
+    "sha256_original": "6adb81914e735b0c4171246d616cec5332259a2c8fe285f493bea20a6abec4bd",
+    "packaged": "historical_source/review_validation_20260928/4.4_图6图7重绘/draw_figures.py"
+  },
+  {
+    "source": "review_validation_20260928/4.4_图8重绘/draw_figure8.py",
+    "sha256_original": "dc7ee2283d9ad294e3b32945a103b3f187e542a1d8899ec3ac3f1f0768f58c92",
+    "packaged": "historical_source/review_validation_20260928/4.4_图8重绘/draw_figure8.py"
+  },
+  {
+    "source": "方向证据盘点_20260922/run_pairing_precheck/run_precheck.py",
+    "sha256_original": "2e3f0f376e20b9eed21c6bdce24324b1ed9738812e2a71dee63fd6db85425725",
+    "packaged": "historical_source/方向证据盘点_20260922/run_pairing_precheck/run_precheck.py"
+  },
+  {
+    "source": "Chinese_revision_20261026/run_revision_experiments.py",
+    "sha256_original": "ad77054c5c750d3dd44c90e25c2bceeba660dba329f6a175011bdd3363ce1d29",
+    "packaged": "historical_source/revision_20261026/run_revision_experiments.py"
+  },
+  {
+    "source": "Chinese_revision_20261026/summarize_revision_experiments.py",
+    "sha256_original": "2d31454d1bfee18ec92198d7ea3e970ac0a2bc3495c5742d7dd75cca39da47d4",
+    "packaged": "historical_source/revision_20261026/summarize_revision_experiments.py"
+  },
+  {
+    "source": "Chinese_revision_20261026/verify_revision_replay.py",
+    "sha256_original": "4aedcc5d2f2ea0e41de88efb9a91a5201852da32f55e2f79a354a170c1a527da",
+    "packaged": "historical_source/revision_20261026/verify_revision_replay.py"
+  }
+]

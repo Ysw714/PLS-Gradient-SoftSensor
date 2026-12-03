@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "new_model_checkpoint_and_best_epoch_checks": 28,
+  "original_main_table_reproduced": true,
+  "all_112_error_cubes_shape_checked": true,
+  "run_bootstrap_independently_checked_first12_each_contrast": true,
+  "historical_files_hash_unchanged": true,
+  "new_fit_count": 28,
+  "new_epochs": 723,
+  "all_cells_reported": 16,
+  "per_seed_rows": 112
+}

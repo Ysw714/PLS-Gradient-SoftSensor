@@ -1,2 +1,4 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Keep checked-in bytes stable for FILES_SHA256.json.
+* -text
+*.npz binary
+*.pt binary

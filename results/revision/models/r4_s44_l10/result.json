@@ -1,0 +1,17 @@
+{
+  "seed": 44,
+  "rank": 4,
+  "lambda": 10.0,
+  "key": "r4_s44_l10",
+  "source_mse": 0.01094765595584426,
+  "source_sensitivity": 2.4201788619393483e-05,
+  "source_budget": 0.01109852449555914,
+  "eligible": true,
+  "source_mse_cost_pct": 1.3923115338757786,
+  "best_epoch": 24,
+  "epochs_run": 30,
+  "checkpoint_sha256": "97dd24fd8ae69087639efd494b5e31e1bbb60295bb94cbab174d312a1e9692a6",
+  "initial_hash": "a29b70fcc590b162e7a33342a8b4e47ea62a8608ed254fac2f57f9418908c34a",
+  "seconds": 96.31697177886963,
+  "target_access_during_fit": false
+}

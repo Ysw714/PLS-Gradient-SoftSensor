@@ -1,0 +1,26 @@
+{
+  "ranks": [
+    {
+      "rank": 1,
+      "source_val_mse": 0.014617183954684363
+    },
+    {
+      "rank": 2,
+      "source_val_mse": 0.013840628687859211
+    },
+    {
+      "rank": 4,
+      "source_val_mse": 0.012366182397711903
+    },
+    {
+      "rank": 8,
+      "source_val_mse": 0.01094879804223824
+    }
+  ],
+  "chosen_rank": 8,
+  "dimension": 231,
+  "definition": "Orthonormal span of PLS x_rotations in last7x33 normal-minmax input coordinates; TCN receptive field7.",
+  "selection": "Minimum source validation regression MSE, no target-domain inputs or labels.",
+  "not_causal": "Predictive linear source subspace only; not proof of quality invariance or causal directions.",
+  "basis_sha256": "702b7b8c9b127a63742d6d57efaee5cf0bfe360d01b496f632aa3033c7bb0cf2"
+}

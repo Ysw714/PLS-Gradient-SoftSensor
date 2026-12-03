@@ -1,0 +1,292 @@
+{
+  "date": "2026-10-26",
+  "source_faults": [
+    0,
+    1,
+    10
+  ],
+  "train_runs": [
+    1,
+    25
+  ],
+  "val_runs": [
+    26,
+    32
+  ],
+  "seeds": [
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "new_configs": [
+    {
+      "seed": 43,
+      "rank": 2,
+      "lambda": 10.0,
+      "key": "r2_s43_l10"
+    },
+    {
+      "seed": 43,
+      "rank": 4,
+      "lambda": 10.0,
+      "key": "r4_s43_l10"
+    },
+    {
+      "seed": 43,
+      "rank": 16,
+      "lambda": 10.0,
+      "key": "r16_s43_l10"
+    },
+    {
+      "seed": 43,
+      "rank": 8,
+      "lambda": 100.0,
+      "key": "r8_s43_l100"
+    },
+    {
+      "seed": 44,
+      "rank": 2,
+      "lambda": 10.0,
+      "key": "r2_s44_l10"
+    },
+    {
+      "seed": 44,
+      "rank": 4,
+      "lambda": 10.0,
+      "key": "r4_s44_l10"
+    },
+    {
+      "seed": 44,
+      "rank": 16,
+      "lambda": 10.0,
+      "key": "r16_s44_l10"
+    },
+    {
+      "seed": 44,
+      "rank": 8,
+      "lambda": 100.0,
+      "key": "r8_s44_l100"
+    },
+    {
+      "seed": 45,
+      "rank": 2,
+      "lambda": 10.0,
+      "key": "r2_s45_l10"
+    },
+    {
+      "seed": 45,
+      "rank": 4,
+      "lambda": 10.0,
+      "key": "r4_s45_l10"
+    },
+    {
+      "seed": 45,
+      "rank": 16,
+      "lambda": 10.0,
+      "key": "r16_s45_l10"
+    },
+    {
+      "seed": 45,
+      "rank": 8,
+      "lambda": 100.0,
+      "key": "r8_s45_l100"
+    },
+    {
+      "seed": 46,
+      "rank": 2,
+      "lambda": 10.0,
+      "key": "r2_s46_l10"
+    },
+    {
+      "seed": 46,
+      "rank": 4,
+      "lambda": 10.0,
+      "key": "r4_s46_l10"
+    },
+    {
+      "seed": 46,
+      "rank": 16,
+      "lambda": 10.0,
+      "key": "r16_s46_l10"
+    },
+    {
+      "seed": 46,
+      "rank": 8,
+      "lambda": 100.0,
+      "key": "r8_s46_l100"
+    },
+    {
+      "seed": 47,
+      "rank": 2,
+      "lambda": 10.0,
+      "key": "r2_s47_l10"
+    },
+    {
+      "seed": 47,
+      "rank": 4,
+      "lambda": 10.0,
+      "key": "r4_s47_l10"
+    },
+    {
+      "seed": 47,
+      "rank": 16,
+      "lambda": 10.0,
+      "key": "r16_s47_l10"
+    },
+    {
+      "seed": 47,
+      "rank": 8,
+      "lambda": 100.0,
+      "key": "r8_s47_l100"
+    },
+    {
+      "seed": 48,
+      "rank": 2,
+      "lambda": 10.0,
+      "key": "r2_s48_l10"
+    },
+    {
+      "seed": 48,
+      "rank": 4,
+      "lambda": 10.0,
+      "key": "r4_s48_l10"
+    },
+    {
+      "seed": 48,
+      "rank": 16,
+      "lambda": 10.0,
+      "key": "r16_s48_l10"
+    },
+    {
+      "seed": 48,
+      "rank": 8,
+      "lambda": 100.0,
+      "key": "r8_s48_l100"
+    },
+    {
+      "seed": 49,
+      "rank": 2,
+      "lambda": 10.0,
+      "key": "r2_s49_l10"
+    },
+    {
+      "seed": 49,
+      "rank": 4,
+      "lambda": 10.0,
+      "key": "r4_s49_l10"
+    },
+    {
+      "seed": 49,
+      "rank": 16,
+      "lambda": 10.0,
+      "key": "r16_s49_l10"
+    },
+    {
+      "seed": 49,
+      "rank": 8,
+      "lambda": 100.0,
+      "key": "r8_s49_l100"
+    }
+  ],
+  "new_tcn_fits": 28,
+  "new_pls_fits": 3,
+  "rank_sensitivity": {
+    "lambda": 10,
+    "ranks": [
+      2,
+      4,
+      8,
+      16
+    ]
+  },
+  "lambda_sensitivity": {
+    "rank": 8,
+    "lambdas": [
+      0,
+      0.1,
+      1,
+      10,
+      100
+    ]
+  },
+  "max_epochs": 30,
+  "patience": 10,
+  "epoch_cap": 840,
+  "max_training_seconds_per_fit": 3600,
+  "max_training_wall_seconds": 28800,
+  "cpu_threads_per_worker": 2,
+  "max_parallel_workers": 4,
+  "checkpoint": "Minimum pooled source validation MSE, strict improvement; identical to original equal-sized three source groups",
+  "source_budget": "Each seed historical ERM mean+SEM over seven Run identifiers; record feasibility, do not reseat main-table model",
+  "target_batches": {
+    "main": [
+      221,
+      230
+    ],
+    "later": [
+      231,
+      240
+    ]
+  },
+  "target_scope": "Previously exposed fixed-run evaluation, not fresh independent validation",
+  "target_use": "Diagnostics only; no target-driven rank/lambda/epoch/seed selection; report every config including adverse results",
+  "stop": "Stop after exact preregistered grid; no automatic expansion if optimum at boundary; fail nonfinite run and investigate code, never retune to rescue results",
+  "sampling": "Original seed*1000+epoch point batches and seed*1000+20000+epoch penalty sampling",
+  "runtime": {
+    "torch": "2.9.1+cu128",
+    "numpy": "2.3.3",
+    "threads": 2
+  },
+  "initial_hashes": {
+    "43": "503f9b61843e5b62021b5a68a0cef6adf1d0d652284acb8c2990e4a1c9041ba3",
+    "44": "a29b70fcc590b162e7a33342a8b4e47ea62a8608ed254fac2f57f9418908c34a",
+    "45": "e1b9abd20d8866a1ef9313f07005391ad3569bb0b13445cc6b16bf01eaea3ae7",
+    "46": "397d906086648e975298d0a8ffa23fbb6a43c5987e1d5cf5c1ab6d173e03d2cc",
+    "47": "b2fea34e62a1f855fbea9ee2f75c8f369cd069dba5f50e6063716663bff95644",
+    "48": "dbf8ecfacdc5f17351bc48123d8686b1644ceee5d2bf8f9a74cde49a05ac6807",
+    "49": "ff85bcd73ae9bef7b47b42a56a9952ed780e18c846a6dd3754f3d943a0cae1bc"
+  },
+  "hashes": {
+    "<PROJECT_ROOT>\\Chinese_revision_20261026\\run_revision_experiments.py": "ad77054c5c750d3dd44c90e25c2bceeba660dba329f6a175011bdd3363ce1d29",
+    "<PROJECT_ROOT>\\experiment_backbone_fit_v1\\run.py": "482a0c32671fe3b95f397533ab5acefc540db5a9a85fb61aae647ac39f32e524",
+    "<PROJECT_ROOT>\\experiment_backbone_fit_v1\\backbones.py": "8d765708ce3f91ebd1d68caf039c7302e400ed40974116ff2064f034af1125c1",
+    "<PROJECT_ROOT>\\experiment_robust_tcn_v1\\objectives.py": "6510626f0756df78832cda02b4c2d99c4b33080a74e8abce5d9af9803607fb02",
+    "<PROJECT_ROOT>\\experiment_directional_a_v1\\common_a.py": "62d2af4fb688838cdbd8f51831d893799cfca1db1d9c3df0d1f7e05760074c5a",
+    "<PROJECT_ROOT>\\experiment_directional_a_v1\\basis.npz": "702b7b8c9b127a63742d6d57efaee5cf0bfe360d01b496f632aa3033c7bb0cf2",
+    "<PROJECT_ROOT>\\experiment_robust_tcn_v1\\normal_minmax.npz": "7c5bbe62bd5a50eb24b08b580bdcf618d8811cdca563e34c74c688952af87db7",
+    "<DATA_ROOT>\\revision_20260909\\online_input_v1\\te_online33.npz": "98501b03d4075d0a1db13df995f736c8190a03748835b60893cb1c0a93f02458",
+    "<PROJECT_ROOT>\\Chinese_revision_20261026\\steps12\\candidate_inventory.json": "e03659a55473fceadeba6e587ef05994dfd4a7b46675ba511926f94b841003b6",
+    "<PROJECT_ROOT>\\review_validation_20260928\\seed_extension_43_44\\erm_s43_l0\\mean.pt": "806c6ad6afac0d38456b8ceed9c96c9101048011f375fe5a73a4737f3dbb45c9",
+    "<PROJECT_ROOT>\\review_validation_20260928\\seed_extension_43_44\\pls_s43_l0.1\\mean.pt": "d0799a80799e6a34892d0df5c237d81844968afffcd0ba384dacb0e015d2ca93",
+    "<PROJECT_ROOT>\\review_validation_20260928\\seed_extension_43_44\\pls_s43_l1\\mean.pt": "e5b21764c02b66932a3f153525939accc00ded648f9d2000938819c6ce6f5532",
+    "<PROJECT_ROOT>\\review_validation_20260928\\seed_extension_43_44\\pls_s43_l10\\mean.pt": "1f0772ce1ec289d8fc35951e49afe4382e0b102928b43335d8f79a828639d0fc",
+    "<PROJECT_ROOT>\\review_validation_20260928\\seed_extension_43_44\\erm_s44_l0\\mean.pt": "87644cf7dc4cf52f3a9ff5575736e28a139be27fdbb5d6fc800552b62884baee",
+    "<PROJECT_ROOT>\\review_validation_20260928\\seed_extension_43_44\\pls_s44_l0.1\\mean.pt": "107996ca3420a1ecd84c8ac8a78dfde6ea2c699f8f778e235ca46903cc2f4e5e",
+    "<PROJECT_ROOT>\\review_validation_20260928\\seed_extension_43_44\\pls_s44_l1\\mean.pt": "f5e17cef500e2159fa48131a4fc4ccbb4e53d67863c476f195667e7beb082c02",
+    "<PROJECT_ROOT>\\review_validation_20260928\\seed_extension_43_44\\pls_s44_l10\\mean.pt": "9ce7bd11ae6f86517bc2162e9de5a7f2d17ff15c5059c98121c64ac4b08291d2",
+    "<PROJECT_ROOT>\\experiment_erm_pls_factor_v1\\erm_45_lambda0\\mean.pt": "9bc78a487478f7195033ab3132600d9042c49d6b9afdb50d1184ef7f34862571",
+    "<PROJECT_ROOT>\\experiment_erm_pls_factor_v1\\erm_45_lambda0.1\\mean.pt": "9d57b970d522c417c2097e5d4f8080aec3e9e6b3837580e58a3fa32e9ae83bd1",
+    "<PROJECT_ROOT>\\experiment_erm_pls_factor_v1\\erm_45_lambda1\\mean.pt": "a4894078cf728f944b4336d97d4ac75e24860be053f520a76ec9948285ed797e",
+    "<PROJECT_ROOT>\\experiment_erm_pls_factor_v1\\erm_45_lambda10\\mean.pt": "06facc859470f01aea959545b194e20fd6870f3ff1603528207e733064b787ab",
+    "<PROJECT_ROOT>\\experiment_erm_pls_factor_v1\\erm_46_lambda0\\mean.pt": "0af61abebecab832cce172a9140e08acb4bf3a5610de7c7c8e210df9af122cc8",
+    "<PROJECT_ROOT>\\experiment_erm_pls_factor_v1\\erm_46_lambda0.1\\mean.pt": "ca0793bad1e8e0893960a1d28546aa51b8a0a63990fa7b207fe5d879e5c0d863",
+    "<PROJECT_ROOT>\\experiment_erm_pls_factor_v1\\erm_46_lambda1\\mean.pt": "36d55979b01723555474b951e8f70e3123fe25a1effc12cd1fcc772ad91420ed",
+    "<PROJECT_ROOT>\\experiment_erm_pls_factor_v1\\erm_46_lambda10\\mean.pt": "70c58cd46e603d945b46382609dd6a4dfccd3cd878a0600cdc2be05b704926a7",
+    "<PROJECT_ROOT>\\experiment_erm_pls_factor_v1\\erm_47_lambda0\\mean.pt": "62c43199b8898716d5c5f8c94062087e4b4ddcb8d05b1199b6720a273754b473",
+    "<PROJECT_ROOT>\\experiment_erm_pls_factor_v1\\erm_47_lambda0.1\\mean.pt": "8b8c84d913417f2e5178c6b23265532a16da185e02a97ad9984590e466776241",
+    "<PROJECT_ROOT>\\experiment_erm_pls_factor_v1\\erm_47_lambda1\\mean.pt": "d48b832ba5c690800639290bbe074a960e17585163a02aa3ad1c478b8828faa4",
+    "<PROJECT_ROOT>\\experiment_erm_pls_factor_v1\\erm_47_lambda10\\mean.pt": "524ffd7a5734e1a635ba112eb8217753e3866e1c726f6299937006a5787e41d6",
+    "<PROJECT_ROOT>\\review_validation_20260928\\seed_extension\\erm_s48_l0\\mean.pt": "9f006dd01f3a5f4b26c97795cad00046dd04e4822cca82ed90cde26c76ef27da",
+    "<PROJECT_ROOT>\\review_validation_20260928\\seed_extension\\pls_s48_l0.1\\mean.pt": "42ac6ca74e4b3eb633f8009e9c5ffacb723958ec4fc92a44270f8cf3ed964448",
+    "<PROJECT_ROOT>\\review_validation_20260928\\seed_extension\\pls_s48_l1\\mean.pt": "d55c2c65a35aaee4d80f0d09b6c14286257e797ff9184ce257bc5734bf8967a9",
+    "<PROJECT_ROOT>\\review_validation_20260928\\seed_extension\\pls_s48_l10\\mean.pt": "4dc71d46f20f4e2fc56b2b85d8c519d99361017643ce98b98ea43dbf10aae3d9",
+    "<PROJECT_ROOT>\\review_validation_20260928\\seed_extension\\erm_s49_l0\\mean.pt": "83677351bd5c634f979d80fd87e9a99b81a2ac2c93894406ba1ef15724e57348",
+    "<PROJECT_ROOT>\\review_validation_20260928\\seed_extension\\pls_s49_l0.1\\mean.pt": "71569b92b28ec84a48ba356eb1046ab8a1cdcf88c91348b31b05e5bb35cd1902",
+    "<PROJECT_ROOT>\\review_validation_20260928\\seed_extension\\pls_s49_l1\\mean.pt": "f6ee9b708426bd7cfb6509c01ffee57299109e3ce30983f0a09d70649ae1b1ff",
+    "<PROJECT_ROOT>\\review_validation_20260928\\seed_extension\\pls_s49_l10\\mean.pt": "5774d5cc27d6a376d0cd19655261bb72a5f68326cad6fd993278a4eb5f7a86c5"
+  }
+}

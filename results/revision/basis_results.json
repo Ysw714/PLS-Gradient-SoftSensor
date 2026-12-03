@@ -1,0 +1,17 @@
+[
+  {
+    "rank": 2,
+    "source_val_mse": 0.013840628687859211,
+    "basis_sha256": "7192f55fa921cea1dff09849e82db029015b56e4f3d4f9b763ff8fa172110a07"
+  },
+  {
+    "rank": 4,
+    "source_val_mse": 0.012366182397711903,
+    "basis_sha256": "8b5a839a03881a323acb93045455b396af894207f46c5beadc65447d2b75d865"
+  },
+  {
+    "rank": 16,
+    "source_val_mse": 0.010911357151593984,
+    "basis_sha256": "05c5290c77cf980b3bf0dd900d4832fd48e1c19502bc8be30f10669819f95ae9"
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "scope": "Diagnostic application of the original source-only rule to the expanded lambda grid; original main-table selections are not overwritten. Not selected using target results.",
+  "choices": [
+    {
+      "seed": 43,
+      "selected_lambda_in_expanded_grid": 100,
+      "source_mse": 0.01087072639991369,
+      "source_sensitivity": 5.43335147540347e-07
+    },
+    {
+      "seed": 44,
+      "selected_lambda_in_expanded_grid": 100,
+      "source_mse": 0.01082629029758947,
+      "source_sensitivity": 3.020177246071398e-07
+    },
+    {
+      "seed": 45,
+      "selected_lambda_in_expanded_grid": 100,
+      "source_mse": 0.01084487409161225,
+      "source_sensitivity": 2.942148285001167e-07
+    },
+    {
+      "seed": 46,
+      "selected_lambda_in_expanded_grid": 100,
+      "source_mse": 0.010856974735601556,
+      "source_sensitivity": 5.657365136357839e-07
+    },
+    {
+      "seed": 47,
+      "selected_lambda_in_expanded_grid": 100,
+      "source_mse": 0.010839821913645359,
+      "source_sensitivity": 4.579223116252251e-07
+    },
+    {
+      "seed": 48,
+      "selected_lambda_in_expanded_grid": 100,
+      "source_mse": 0.010827403764485813,
+      "source_sensitivity": 3.911615067409002e-07
+    },
+    {
+      "seed": 49,
+      "selected_lambda_in_expanded_grid": 100,
+      "source_mse": 0.01082138743696654,
+      "source_sensitivity": 2.8066642698831856e-07
+    }
+  ]
+}
